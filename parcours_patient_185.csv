@@ -1,0 +1,19 @@
+﻿ID,Timestamp_start,Timestamp_end,Category,Activity,Staff
+185,2015-11-12 14:02:34.544,,Entrée des Consultations,Entrée des Consultations,
+185,2015-11-12 14:04:49.140,2015-11-12 14:05:35.946,Salle d'attente ACCUEIL,ACCUEIL.S_Attente_Accueil(1),
+185,2015-11-12 14:05:46.711,2015-11-12 14:08:53.032,Bureau ACCUEIL PRIO,ACCUEIL.Bureau_AccueilPRIO(1),ACCUEIL.Agent_Acc_1(3)
+185,2015-11-12 14:10:29.000,2015-11-12 14:11:12.612,Salle d'attente 5,URO.S_Attente_5(1),
+185,2015-11-12 14:11:29.689,2015-11-12 14:18:20.797,Box Consultations,URO.Box_Consult(5),Op1 : URO.AS(2) - Op2 : URO.MED(6) - 
+185,2015-11-12 14:18:37.874,2015-11-12 14:19:11.517,Salle d'attente 5,URO.S_Attente_5(1),
+185,2015-11-12 14:19:31.420,2015-11-12 14:21:30.370,Débitmétrie,URO.Salle_Débitmétrie(1),Op1 : URO.AS(1) - 
+185,2015-11-12 14:21:50.273,2015-11-12 14:22:13.660,Salle d'attente 5,URO.S_Attente_5(1),
+185,2015-11-12 14:22:44.067,2015-11-12 14:38:09.189,Box Consultations,URO.Box_Consult(2),Op1 : URO.MED(6) - 
+185,2015-11-12 14:38:39.595,2015-11-12 15:39:43.220,Salle d'attente 5,URO.S_Attente_5(1),
+185,2015-11-12 15:40:14.377,2015-11-12 16:52:31.576,Salle Exam pour Acte IDE,URO.Salle_Examen(2),Op1 : URO.AS(2) - Op2 : URO.IDE(1) -  Op3 : URO.MED(6) et URO.IDE(2) - Op4 : URO.IDE(2) - 
+185,2015-11-12 16:53:02.732,2015-11-12 17:48:11.722,Salle d'attente 5,URO.S_Attente_5(1),
+185,2015-11-12 17:48:42.879,2015-11-12 17:59:46.251,Salle Exam pour Acte IDE,URO.Salle_Examen(3),Op1 : URO.IDE(1) - 
+185,2015-11-12 18:00:17.408,2015-11-12 19:00:13.445,Salle d'attente 5,URO.S_Attente_5(1),
+185,2015-11-12 19:00:43.500,2015-11-12 19:46:50.562,Consultation Annonce après parcours URO,URO.Bureau_Annonce(1),Op1 : URO.IDE_Annonce(1) - 
+185,2015-11-12 19:48:16.389,2015-11-12 19:48:36.783,File d'attente SORTIE URO,SORTIE_URO.File_Attente(1),
+185,2015-11-12 19:48:42.143,2015-11-12 19:54:46.033,Bureau de Sortie URO,SORTIE_URO.Bureau_Sortie(1),Op1 : SORTIE_URO.Agent_Sortie(1) - Op2 : SORTIE_URO.Agent_Sortie(1) - 
+185,2015-11-12 19:56:49.050,,Sortie des Consultations,Sortie des Consultations,

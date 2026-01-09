@@ -1,0 +1,254 @@
+{
+  "patient_id": "185",
+  "entry_time": "12/11/2015 14:02:34",
+  "exit_time": "12/11/2015 19:54:46",
+  "total_duration_minutes": 352.19,
+  "nodes": [
+    {
+      "id": 1,
+      "label": "Entrée des Consultations",
+      "category": "Entrée des Consultations",
+      "timestamp_start": "12/11/2015 14:02:34",
+      "timestamp_end": null,
+      "staff": null
+    },
+    {
+      "id": 2,
+      "label": "ACCUEIL.S_Attente_Accueil(1)",
+      "category": "Salle d'attente ACCUEIL",
+      "timestamp_start": "12/11/2015 14:04:49",
+      "timestamp_end": "12/11/2015 14:05:35",
+      "staff": null,
+      "duration_minutes": 0.78
+    },
+    {
+      "id": 3,
+      "label": "ACCUEIL.Bureau_AccueilPRIO(1)",
+      "category": "Bureau ACCUEIL PRIO",
+      "timestamp_start": "12/11/2015 14:05:46",
+      "timestamp_end": "12/11/2015 14:08:53",
+      "staff": "ACCUEIL.Agent_Acc_1(3)",
+      "duration_minutes": 3.11
+    },
+    {
+      "id": 4,
+      "label": "URO.S_Attente_5(1)",
+      "category": "Salle d'attente 5",
+      "timestamp_start": "12/11/2015 14:10:29",
+      "timestamp_end": "12/11/2015 14:11:12",
+      "staff": null,
+      "duration_minutes": 0.73
+    },
+    {
+      "id": 5,
+      "label": "URO.Box_Consult(5)",
+      "category": "Box Consultations",
+      "timestamp_start": "12/11/2015 14:11:29",
+      "timestamp_end": "12/11/2015 14:18:20",
+      "staff": "Op1 : URO.AS(2) - Op2 : URO.MED(6) - ",
+      "duration_minutes": 6.85
+    },
+    {
+      "id": 6,
+      "label": "URO.S_Attente_5(1)",
+      "category": "Salle d'attente 5",
+      "timestamp_start": "12/11/2015 14:18:37",
+      "timestamp_end": "12/11/2015 14:19:11",
+      "staff": null,
+      "duration_minutes": 0.56
+    },
+    {
+      "id": 7,
+      "label": "URO.Salle_Débitmétrie(1)",
+      "category": "Débitmétrie",
+      "timestamp_start": "12/11/2015 14:19:31",
+      "timestamp_end": "12/11/2015 14:21:30",
+      "staff": "Op1 : URO.AS(1) - ",
+      "duration_minutes": 1.98
+    },
+    {
+      "id": 8,
+      "label": "URO.S_Attente_5(1)",
+      "category": "Salle d'attente 5",
+      "timestamp_start": "12/11/2015 14:21:50",
+      "timestamp_end": "12/11/2015 14:22:13",
+      "staff": null,
+      "duration_minutes": 0.39
+    },
+    {
+      "id": 9,
+      "label": "URO.Box_Consult(2)",
+      "category": "Box Consultations",
+      "timestamp_start": "12/11/2015 14:22:44",
+      "timestamp_end": "12/11/2015 14:38:09",
+      "staff": "Op1 : URO.MED(6) - ",
+      "duration_minutes": 15.42
+    },
+    {
+      "id": 10,
+      "label": "URO.S_Attente_5(1)",
+      "category": "Salle d'attente 5",
+      "timestamp_start": "12/11/2015 14:38:39",
+      "timestamp_end": "12/11/2015 15:39:43",
+      "staff": null,
+      "duration_minutes": 61.06
+    },
+    {
+      "id": 11,
+      "label": "URO.Salle_Examen(2)",
+      "category": "Salle Exam pour Acte IDE",
+      "timestamp_start": "12/11/2015 15:40:14",
+      "timestamp_end": "12/11/2015 16:52:31",
+      "staff": "Op1 : URO.AS(2) - Op2 : URO.IDE(1) -  Op3 : URO.MED(6) et URO.IDE(2) - Op4 : URO.IDE(2) - ",
+      "duration_minutes": 72.29
+    },
+    {
+      "id": 12,
+      "label": "URO.S_Attente_5(1)",
+      "category": "Salle d'attente 5",
+      "timestamp_start": "12/11/2015 16:53:02",
+      "timestamp_end": "12/11/2015 17:48:11",
+      "staff": null,
+      "duration_minutes": 55.15
+    },
+    {
+      "id": 13,
+      "label": "URO.Salle_Examen(3)",
+      "category": "Salle Exam pour Acte IDE",
+      "timestamp_start": "12/11/2015 17:48:42",
+      "timestamp_end": "12/11/2015 17:59:46",
+      "staff": "Op1 : URO.IDE(1) - ",
+      "duration_minutes": 11.06
+    },
+    {
+      "id": 14,
+      "label": "URO.S_Attente_5(1)",
+      "category": "Salle d'attente 5",
+      "timestamp_start": "12/11/2015 18:00:17",
+      "timestamp_end": "12/11/2015 19:00:13",
+      "staff": null,
+      "duration_minutes": 59.93
+    },
+    {
+      "id": 15,
+      "label": "URO.Bureau_Annonce(1)",
+      "category": "Consultation Annonce après parcours URO",
+      "timestamp_start": "12/11/2015 19:00:43",
+      "timestamp_end": "12/11/2015 19:46:50",
+      "staff": "Op1 : URO.IDE_Annonce(1) - ",
+      "duration_minutes": 46.12
+    },
+    {
+      "id": 16,
+      "label": "SORTIE_URO.File_Attente(1)",
+      "category": "File d'attente SORTIE URO",
+      "timestamp_start": "12/11/2015 19:48:16",
+      "timestamp_end": "12/11/2015 19:48:36",
+      "staff": null,
+      "duration_minutes": 0.34
+    },
+    {
+      "id": 17,
+      "label": "SORTIE_URO.Bureau_Sortie(1)",
+      "category": "Bureau de Sortie URO",
+      "timestamp_start": "12/11/2015 19:48:42",
+      "timestamp_end": "12/11/2015 19:54:46",
+      "staff": "Op1 : SORTIE_URO.Agent_Sortie(1) - Op2 : SORTIE_URO.Agent_Sortie(1) - ",
+      "duration_minutes": 6.06
+    },
+    {
+      "id": 18,
+      "label": "Sortie des Consultations",
+      "category": "Sortie des Consultations",
+      "timestamp_start": "12/11/2015 19:56:49",
+      "timestamp_end": null,
+      "staff": null
+    }
+  ],
+  "edges": [
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "wait_time_minutes": 0.18
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "wait_time_minutes": 1.6
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "wait_time_minutes": 0.28
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "wait_time_minutes": 0.28
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "wait_time_minutes": 0.33
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "wait_time_minutes": 0.33
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "wait_time_minutes": 0.51
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "wait_time_minutes": 0.51
+    },
+    {
+      "from": 10,
+      "to": 11,
+      "wait_time_minutes": 0.52
+    },
+    {
+      "from": 11,
+      "to": 12,
+      "wait_time_minutes": 0.52
+    },
+    {
+      "from": 12,
+      "to": 13,
+      "wait_time_minutes": 0.52
+    },
+    {
+      "from": 13,
+      "to": 14,
+      "wait_time_minutes": 0.52
+    },
+    {
+      "from": 14,
+      "to": 15,
+      "wait_time_minutes": 0.5
+    },
+    {
+      "from": 15,
+      "to": 16,
+      "wait_time_minutes": 1.43
+    },
+    {
+      "from": 16,
+      "to": 17,
+      "wait_time_minutes": 0.09
+    },
+    {
+      "from": 17,
+      "to": 18,
+      "wait_time_minutes": 2.05
+    }
+  ]
+}
